@@ -63,8 +63,17 @@ A "Show sources" panel lists retrieved Q/As with categories + similarity.
 **4. Zero Hallucinations**  
 Bot **never generates** answers.  
 It only returns answers written in your CSV dataset.
-
 ---
+
+## 🚀 Live demo / Deployment
+
+A live version of the Campus Helpdesk Bot is deployed on Streamlit Community Cloud:
+
+**Live demo:** https://campus-appdesk-bot-rj3hvhvdnxjda5zr7s4ckl.streamlit.app/
+
+![Streamlit](https://img.shields.io/badge/Streamlit-Deployed-brightgreen)
+
+> Note: The demo is hosted on Streamlit Community Cloud (free tier). The app may take ~10–30 seconds to wake if idle.
 
 ## 🔧 Installation & Setup
 
